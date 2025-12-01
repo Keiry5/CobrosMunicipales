@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_orig"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_icono"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CobrosApp">
+
+        <activity android:name=".ui.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <activity android:name=".ui.CredencialesActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.LoginActivity"/>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.CredencialesActivity"/>
+
+        <activity
+
+            android:name=".ui.ListarPuestosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ListarComerciantesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GestionarPuestoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.FormularioPuestoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.FormularioComercianteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.FormularioCobroActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.HistorialCobrosActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
